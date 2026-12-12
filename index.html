@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Feed Help Center — answers on registration, marketplace, machinery and logistics bookings, and government schemes."
+    />
+    <meta name="theme-color" content="#16845e" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+    <!-- Fonts: Fraunces (display) + Plus Jakarta Sans (UI), self-hosted (see css/styles.css) -->
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="assets/fonts/pjs-latin-normal.woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="assets/fonts/fraunces-latin-normal.woff2"
+      crossorigin
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Help Center · Feed</title>
+  </head>
+  <body>
+    <div class="shell">
+      <a class="skip-link" href="#help-search">Skip to search</a>
+
+      <main id="main" class="main">
+        <!-- ============================ Hero ============================ -->
+        <section class="hero" aria-labelledby="help-title">
+          <div class="frame">
+            <div class="hero__panel">
+              <!-- Scenery: soft tan and sage circles over a peach-to-sage wash -->
+              <div class="hero__scenery" aria-hidden="true">
+                <span class="hero__orb hero__orb--tan"></span>
+                <span class="hero__orb hero__orb--sage"></span>
+                <span class="hero__orb hero__orb--moss"></span>
+              </div>
+
+              <div class="hero__body">
+                <div class="hero__copy">
+                  <h1 id="help-title" class="hero__title">
+                    <em>
+                      FAQs
+                      <svg
+                        class="hero__swoosh"
+                        viewBox="0 0 200 24"
+                        preserveAspectRatio="none"
+                        aria-hidden="true"
+                      >
+                        <path d="M5 17C48 7 118 3 196 11" />
+                      </svg>
+                    </em>
+                  </h1>
+                  <p class="hero__lead">
+                    Search our help articles or pick a topic to get answers about
+                    registration, the marketplace, booking services, exports and
+                    government schemes.
+                  </p>
+
+                  <!-- ===================== Search ===================== -->
+                  <form role="search" class="search" novalidate>
+                    <label for="help-search" class="sr-only">Search help articles</label>
+
+                    <div class="search__field">
+                      <svg
+                        class="search__icon"
+                        width="22"
+                        height="22"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.9"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="M20 20l-3.5-3.5" />
+                      </svg>
+                      <input
+                        id="help-search"
+                        type="search"
+                        class="search__input"
+                        placeholder="Search FAQs, e.g. booking"
+                        autocomplete="off"
+                        spellcheck="false"
+                        enterkeyhint="search"
+                        aria-describedby="help-search-hint"
+                      />
+                      <button
+                        type="button"
+                        class="search__clear"
+                        aria-label="Clear search"
+                        hidden
+                      >
+                        <svg
+                          width="15"
+                          height="15"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2.4"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          focusable="false"
+                        >
+                          <path d="M6 6l12 12M18 6L6 18" />
+                        </svg>
+                      </button>
+                      <button type="submit" class="search__submit">
+                        <span class="search__submit-label">Search</span>
+                        <span class="search__submit-arrow" aria-hidden="true">
+                          <svg
+                            width="16"
+                            height="16"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2.2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            focusable="false"
+                          >
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                          </svg>
+                        </span>
+                      </button>
+                    </div>
+
+                    <p id="help-search-hint" class="sr-only">
+                      Results update as you type. Press Escape to clear the search.
+                    </p>
+
+                    <div class="search__below">
+                      <div class="search__suggestions">
+                        <span class="search__suggestions-label">Popular</span>
+                        <ul class="search__chips"></ul>
+                      </div>
+                      <p class="search__status" aria-live="polite" hidden></p>
+                    </div>
+                  </form>
+
+                  <a class="hero__fact" href="#topics">
+                    <span class="hero__fact-icon" aria-hidden="true">
+                      <svg
+                        width="18"
+                        height="18"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.9"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        focusable="false"
+                      >
+                        <path d="M12 3L3 7l9 4 9-4-9-4z" />
+                        <path d="M5 9v7l7 4 7-4V9" />
+                        <path d="M12 11v9" />
+                      </svg>
+                    </span>
+                    <span class="hero__fact-text">
+                      <strong>5 help topics</strong>
+                      <span>Browse by category</span>
+                    </span>
+                  </a>
+                </div>
+
+                <span class="hero__divider" aria-hidden="true"></span>
+
+                <div class="hero__visual">
+                  <img
+                    class="hero__illustration"
+                    src="assets/images/help-center-chat-1376.png"
+                    srcset="
+                      assets/images/help-center-chat-720.png   720w,
+                      assets/images/help-center-chat-1376.png 1376w
+                    "
+                    sizes="(max-width: 1024px) 90vw, 40vw"
+                    width="1376"
+                    height="768"
+                    alt="Illustration of two people chatting at a desk, surrounded by speech bubbles and question marks"
+                    fetchpriority="high"
+                    decoding="async"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========================= Topics ========================= -->
+        <section id="topics" class="topics" aria-labelledby="topics-title">
+          <div class="frame">
+            <header class="topics__band">
+              <span class="topics__arcs" aria-hidden="true"></span>
+              <div class="topics__heading">
+                <p class="eyebrow topics__eyebrow">Topics</p>
+                <h2 id="topics-title" class="topics__title">
+                  Browse by <em>topic</em>
+                </h2>
+              </div>
+              <p class="topics__subtitle"></p>
+            </header>
+
+            <ul class="topics__grid"></ul>
+            <p class="topics__no-match" hidden></p>
+          </div>
+        </section>
+
+        <!-- ========================== FAQs ========================== -->
+        <section id="faqs" class="faqs" aria-labelledby="faqs-title">
+          <div class="frame">
+            <div class="faqs__panel">
+              <div class="faqs__layout">
+                <div class="faqs__intro">
+                  <p class="eyebrow">Questions</p>
+                  <h2 id="faqs-title" class="faqs__title">Popular questions</h2>
+                  <p class="faqs__summary" aria-live="polite" aria-atomic="true"></p>
+                  <button type="button" class="faqs__filter-chip" hidden>
+                    <span class="faqs__filter-close"></span>
+                  </button>
+                </div>
+
+                <div class="faqs__content">
+                  <ol class="faqs__list"></ol>
+                  <div class="empty" hidden></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
